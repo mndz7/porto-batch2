@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Ahmad Mundzir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>My Portofolio</h1>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+      <ul id="nav-links">
+        <li><a href="#about" class="active">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="profile">
+      <img src="img/images.jpeg" alt="Foto Profile Saya">
+      <h2>Ahmad Mundzir</h2>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>Hello! I'm Ahmad Mundzir, a passionate web developer with experience in creating dynamic and responsive websites. I love coding and continuously learning new technologies to enhance my skills.</p>
+    </section>
+
+    <section id="projects" class="card">
+      <h2>Projects</h2>
+      <ul class="project-list">
+        <li><strong>Project 1:</strong> E-commerce Website - A fully functional online store built with HTML, CSS, and JavaScript.</li>
+        <li><strong>Project 2:</strong> Portfolio Website - A personal portfolio showcasing my skills and projects.</li>
+        <li><strong>Project 3:</strong> Blog Platform - A simple blogging platform with user authentication and CRUD functionality.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:ahmadmundzir59@gmail.com">ahmadmundzir59@gmail.com</a></p>
+      <p>Phone: +62 895-3186-2547</p>
+      <p>Instagram: <a href="https://www.instagram.com/a_mndz7" target="_blank">instagram.com/a_mndz7</a></p>
+
+      <!-- Tambahan Form Kontak sederhana -->
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+    <p class="copyright">&copy; 2025 Ahmad Mundzir. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Hamburger menu toggle
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+
+    // Active link effect
+    const links = document.querySelectorAll("nav ul li a");
+    links.forEach(link => {
+      link.addEventListener("click", () => {
+        links.forEach(l => l.classList.remove("active"));
+        link.classList.add("active");
+      });
+    });
+  </script>
+</body>
+</html>
